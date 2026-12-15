@@ -112,8 +112,8 @@ Through this practical assignment, I practiced using basic and nested selection 
 
 ## Repository Files
 
-- `StudiKasus125.java` – Case Study 1.
-- `StudiKasus225.java` – Case Study 2.
+- StudiKasus125.java – Case Study 1.
+- StudiKasus225.java – Case Study 2.
 - `BasicProgrammingReportJobsheet6.md` – Practical report.
 
 ## Notes Before Submission

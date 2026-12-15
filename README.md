@@ -1,4 +1,4 @@
-Hasil Uji Studi Kasus 2 oleh <Fathan>
+Hasil Uji Studi Kasus 2 oleh Fathan (12)
 | No | Jenis | Dokumen | Juara/Dana | Output | Sesuai? |
 |----|-------|---------|------------|---------|---------|
 | 1 | BAKORMA | 3 | 1 | TIDAK BERHAK MENERIMA DANA| Ya |
